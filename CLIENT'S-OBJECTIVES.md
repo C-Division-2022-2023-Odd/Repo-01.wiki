@@ -8,7 +8,7 @@
 
 
 PROBLEM DEFINITION : 
-hyhdwuihuhdebhdgyd
+The machine should be semi automatic, portable. It should be made up of metal ( aluminium and steel ). The machine should be user friendly.
 
 **IDENTIFYING CONSTRAINTS** 
 
@@ -24,6 +24,7 @@ hyhdwuihuhdebhdgyd
 
 
 PROBLEM DEFINITION :
+The machine should be built within a budget of 5000 and the dimension should be 2ft*2ft*5ft. The production time limit for machine is 3 months and it should take 4 minutes to fill a bag.
 
 **ESTABLISHING FUNCTIONS : ** 
 | Sl.no | Functions |
@@ -36,3 +37,4 @@ PROBLEM DEFINITION :
 
 
 Problem definition : 
+The machine should be able to detect load,should be user friendly . It should have sensor and Bluetooth connectivity.It should be hydraulic operated and should have capacity to lift object.
