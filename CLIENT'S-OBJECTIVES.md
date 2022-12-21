@@ -1,0 +1,18 @@
+|Sl.no | Objectives |
+|-------|-----------|
+|1 |The machine should be semi automatic |
+| 2| The machine should be portable |
+| 3 |Machine should be made up of metal |
+| 4 | The machine should operate on electricity and battery should be used for backup |
+|5| The machine should have sensors and Bluetooth connectivity |
+|6 | Machine should be user friendly |
+IDENTIFYING CONSTRAINTS : 
+|Sl.no | Constraints |
+| 1 | The budget of the machine is 5000|
+| 2 |Weight of the operating machine should be 5 kg |
+| 3 | Dimension of the machine should be 2ft*2ft*5ft |
+|4 | Duration of usage of machine should be 3 hours |
+|5 | The production time limit for machine is 3 months |
+| 6 |The maximum capacity to operate for machine is 6 kg |
+| 7 | Time consumed to fill one bag should be 4 minutes |
+-----------------------------------------------------------------------------------------------------------------------------------------------------
