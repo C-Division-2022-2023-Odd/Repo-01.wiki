@@ -35,3 +35,6 @@ PROBLEM DEFINITION :
 |3 |Machine should be hydraulic operated |
 | 4 |Machine should have sensors and Bluetooth connectivity |
 | 5 | Machine should be interactive with user |
+
+
+Problem definition : 
