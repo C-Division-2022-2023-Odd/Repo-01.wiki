@@ -3,8 +3,7 @@
 |1 |The machine should be semi automatic |
 | 2| The machine should be portable |
 | 3 |Machine should be made up of metal |
-|4| The machine should have sensors and Bluetooth connectivity |
-|5 | Machine should be user friendly |
+|4 | Machine should be user friendly |
 
 
 
