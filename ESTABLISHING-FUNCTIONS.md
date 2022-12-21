@@ -36,6 +36,8 @@ ESTABLISHING MEANS - MORPHOLOGICAL CHART
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 CONCEPT GENERATION : 
 - Concept generation 1 : 
+![WhatsApp Image 2022-12-21 at 20 38 51](https://user-images.githubusercontent.com/119515853/208938088-169468b3-8ba1-4e3d-b19f-d8a19fad0eec.jpg)
+
 
 
 
