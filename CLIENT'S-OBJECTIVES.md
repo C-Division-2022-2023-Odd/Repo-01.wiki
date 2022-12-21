@@ -25,4 +25,13 @@ hyhdwuihuhdebhdgyd
 | 7 | Time consumed to fill one bag should be 4 minutes |
 
 
-PROBLEM DEFINITION : 
+PROBLEM DEFINITION :
+
+**ESTABLISHING FUNCTIONS : ** 
+| Sl.no | Functions |
+|-------|-----------|
+| 1 | The machine should have object lifting capacity |
+| 2 | The machine should be able to detect load |
+|3 |Machine should be hydraulic operated |
+| 4 |Machine should have sensors and Bluetooth connectivity |
+| 5 | Machine should be interactive with user |
