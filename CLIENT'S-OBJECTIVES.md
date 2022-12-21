@@ -6,8 +6,16 @@
 | 4 | The machine should operate on electricity and battery should be used for backup |
 |5| The machine should have sensors and Bluetooth connectivity |
 |6 | Machine should be user friendly |
-IDENTIFYING CONSTRAINTS : 
+
+
+
+PROBLEM DEFINITION : 
+hyhdwuihuhdebhdgyd
+
+**IDENTIFYING CONSTRAINTS** 
+
 |Sl.no | Constraints |
+|------|-------------|
 | 1 | The budget of the machine is 5000|
 | 2 |Weight of the operating machine should be 5 kg |
 | 3 | Dimension of the machine should be 2ft*2ft*5ft |
@@ -15,4 +23,6 @@ IDENTIFYING CONSTRAINTS :
 |5 | The production time limit for machine is 3 months |
 | 6 |The maximum capacity to operate for machine is 6 kg |
 | 7 | Time consumed to fill one bag should be 4 minutes |
------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+PROBLEM DEFINITION : 
