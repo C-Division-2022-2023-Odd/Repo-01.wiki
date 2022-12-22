@@ -32,5 +32,12 @@ BASIC SURVEY AND REQUIREMENTS
 |4 | Time taken to fill one bag should be 4 minutes |4 minute |
 |5| material to be used| material used to build ,must be non toxic and light weight|
 
+3.Problem definition 
+
+Need statement:There is a need to transfer material from one place to another using material handling equipments such as conveyer belt , robotic arms , etc.
+
+4.Identifying clients objectives 
+So.no
+
 
 
