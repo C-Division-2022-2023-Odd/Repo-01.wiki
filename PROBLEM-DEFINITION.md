@@ -6,9 +6,8 @@ The filling, packing and stacking of bags
 | Sl.no | Questions | Answers | Objective/Function/Constraint|
 |-------|------------|--------|-------------------------------|
 |1|How much is the budget of the machine? | 5000| Constraint |
-|2 | What are the features to be added ? | Sensor and bluetooth| Objective |
 |3 |Weight of the operating machine | 5kg | Constraint |
-|4 | Dimension of the machine | 2ft*2ft*5ft* |Constraint |
+|4 | Dimension of the machine | 2ft*2ft*2ft* |Constraint |
 |5 | Duration of usage of machine | 3 hours | Constraint |
 |6 | Is the machine automated ?| Semi automatic | Objective |
 |7 | Is it portable or fixed ?| Portable | Objective |
@@ -18,8 +17,7 @@ The filling, packing and stacking of bags
 |11 | Production time limit | 3 months | Constraint |
 |12| Objects lifting capacity | 1 to 5 |Objective |
 |13|Maximum capacity to be able to operate |2 kg |Constraint|
-|14|Connectivity of the product | Bluetooth, touch screen| Function|
-|15 |Time consumed to fill one bag | 4 minutes | Constraint||
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 BASIC SURVEY AND REQUIREMENTS
 |SI.NO|OBSERVATION FROM SURVEYS|REQUIREMENTS|
