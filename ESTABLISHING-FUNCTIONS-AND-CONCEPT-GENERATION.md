@@ -1,11 +1,8 @@
 | Sl. no | Functions |
 |--------|-----------|
 | 1 | Sense the bag |
-| 2 |Transfer bag to filling area |
-| 3 |Fill the bag |
-| 4 |Seal the bag |
-| 5 |Label the bag |
-|6 | Stack bag |
+| 2 |Transfer bag to filling area |  
+|3| Stack bag |
 
 
 FUNCTION TREE
