@@ -37,7 +37,38 @@ BASIC SURVEY AND REQUIREMENTS
 Need statement:There is a need to transfer material from one place to another using material handling equipments such as conveyer belt , robotic arms , etc.
 
 4.Identifying clients objectives 
-So.no
+Sl.no.    Objectives 
+1.        The machine should be portable 
+2.        The machine should be automatic 
+3.        Machine should be user friendly 
+4.        The machine should have a backup source of energy 
+5.        The robot is to be used to move products from one place to another 
+
+
+Problem Definition version 1.1
+Design a semi automatic machine which is portable , user friendly, and should be able to transfer materials from one place to another.It should be able use an emergency source of energy for backup purpose.
+
+Identify Constraints 
+Sl.no.  Constraints 
+1.      The budget for the machine is Rs.5000
+2.      The  dimensions of the machine should be 
+3.      
+
+
+
+Problem definition version 
+
+Establish Functions 
+
+Sl.no      Functions 
+1. 
+
+
+
+
+Problem definition version 
+
+
 
 
 
