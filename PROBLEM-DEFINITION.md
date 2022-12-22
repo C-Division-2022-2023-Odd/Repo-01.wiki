@@ -1,6 +1,6 @@
 1. NEED STATEMENT : 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-The filling, packing and stacking of gunny bags
+The filling, packing and stacking of bags
 --------------------------------------------------------------------------------------------------------------------------------------------------------- 
  1.1 QUESTION AND ANSWER :
 | Sl.no | Questions | Answers | Objective/Function/Constraint|
@@ -34,7 +34,7 @@ BASIC SURVEY AND REQUIREMENTS
 
 3.Problem definition 
 
-Need statement:There is a need to transfer material from one place to another using material handling equipments such as conveyer belt , robotic arms , etc.
+Need statement: There is a need to transfer material from one place to another using material handling equipments such as conveyer belt , robotic arms , etc.
 
 
 
