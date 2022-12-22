@@ -34,7 +34,7 @@ BASIC SURVEY AND REQUIREMENTS
 
 3.Problem definition 
 
-Need statement: There is a need to transfer material from one place to another using material handling equipments such as conveyer belt , robotic arms , etc.
+Need statement: There is a need to fill, pack and transfer bags from one place to another with the means of robotic arms, conveyor belts, forklifters etc.. and should be user friendly. 
 
 
 
