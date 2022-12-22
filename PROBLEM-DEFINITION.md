@@ -23,6 +23,14 @@ The filling, packing and stacking of gunny bags
 |16|Connectivity of the product | Bluetooth, touch screen| Function|
 |17 |Time consumed to fill one bag | 4 minutes | Constraint||
 -------------------------------------------------------------------------------------------------------------------------------------------------------
+BASIC SURVEY AND REQUIREMENTS
+|SI.NO|OBSERVATION FROM SURVEYS|REQUIREMENTS|
+|-----|------------------------|------------|
+|1    | weight of machine |it should be easy to carry and transportable|
+|2|no of operation |the machine should work fine for at least 8 to 10 attempts|
+|3|cost|machine should be built with minimum budget|
+|4 | Time taken to fill one bag should be 4 minutes |4 minute |
+|5| material to be used| material used to build ,must be non toxic and light weight|
 
 
 
