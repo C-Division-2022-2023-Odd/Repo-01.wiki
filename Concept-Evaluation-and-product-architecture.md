@@ -17,3 +17,5 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 |Score (-) |   | -15 | 0 | -12 | -52
 |Total |   | -15 | 0 | 26 | -49
 
+5.1 JUSTIFICATIONS FOR SCORE GIVEN 
+
