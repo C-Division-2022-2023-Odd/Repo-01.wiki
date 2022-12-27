@@ -2,13 +2,13 @@
 |-------|-----------|
 |1 |The machine should be semi automatic |
 | 2| The machine should be portable |
-| 3 |Machine should be made up of metal |
+| 3 |Machine should be made up of acrylic sheet or foam board |
 |4 | Machine should be user friendly |
 
 
 
 PROBLEM DEFINITION : 
-The machine should be semi automatic, portable. It should be made up of metal ( aluminium and steel ). The machine should be user friendly.
+The machine should be semi automatic, portable. It should be made up of acrylic sheet or foam board. The machine should be user friendly.
 
 **IDENTIFYING CONSTRAINTS** 
 
