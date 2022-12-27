@@ -1,8 +1,8 @@
 | Sl. no | Functions |
 |--------|-----------|
-| 1 | Sense the bag |
-| 2 |Transferring bag  | 
-| 3 | Display weight | 
+| 1 | Picking the cube |
+| 2 |Sense the cube  | 
+| 3 |Drop the cube  | 
 |4| Stack bag |
 | 5 | Indicating the end of process | 
 
