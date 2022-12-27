@@ -2,8 +2,8 @@
 |--------|-----------|
 | 1 | Picking the cube |
 | 2 |Sense the cube  | 
-| 3 |Drop the cube  | 
-|4| Stack bag |
+| 3 |Identify the cube  | 
+|4|Drop the cube  |
 | 5 | Indicating the end of process | 
 
 
