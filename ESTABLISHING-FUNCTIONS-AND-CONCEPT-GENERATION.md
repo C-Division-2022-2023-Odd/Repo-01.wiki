@@ -1,7 +1,7 @@
 | Sl. no | Functions |
 |--------|-----------|
 | 1 | Sense the bag |
-| 2 |Transfer bag to filling area | 
+| 2 |Transferring bag  | 
 | 3 | Display weight | 
 |4| Stack bag |
 | 5 | Indicating the end of process | 
