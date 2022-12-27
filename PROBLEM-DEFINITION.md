@@ -13,7 +13,7 @@ The filling, packing and stacking of bags
 |6| Is it portable or fixed ?| Portable | Objective |
 |7| What is the material used on the machine? |Acrylic sheet or  foam board |Objective |
 |8 |Machine production time| 3 months | Constraint |
-|9| Objects lifting capacity | 10 to 100 gms |Objective |
+|9| Objects lifting capacity | 100gm to 1 kg|Objective |
 |10|Maximum capacity to be able to operate |2 to 5 kg| Constraint|
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
