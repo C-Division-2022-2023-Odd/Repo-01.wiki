@@ -19,8 +19,7 @@ The machine should be semi automatic, portable. It should be made up of acrylic 
 | 3 | Dimension of the machine should be 2ft*2ft*5ft |
 |4 | Duration of usage of machine should be 3 hours |
 |5 | The production time limit for machine is 3 months |
-| 6 |The maximum capacity to operate for machine is 6 kg |
-| 7 | Time consumed to fill one bag should be 4 minutes |
+| 6 |The maximum capacity to operate for machine is  2 kg |
 
 
 PROBLEM DEFINITION :
