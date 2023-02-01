@@ -19,7 +19,7 @@
 |8     |Plexiglass|                                          |                      |                 |                             |
 |9     |Conveyor belt|                                          |                      |                 |                             |
 |10    |Robotic arm |                                          |                      |                 |                             |
-|11    |         |                                          |                      |                 |                             |
+
                 
 
 
