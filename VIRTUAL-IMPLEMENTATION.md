@@ -2,7 +2,8 @@
 |---------|----------|--------------|-------------|-------|
 | 3D MODEL |          |            |             |         |
 | FLOW CHART |![image](https://user-images.githubusercontent.com/119601984/216087643-1aacefb5-8c03-4c90-b994-40c946ae1385.png)|![image](https://user-images.githubusercontent.com/119601984/216086830-1e72ed55-b4be-4dfe-9509-28802d16a777.png)|![image](https://user-images.githubusercontent.com/119601984/216102513-fa510e23-a521-4c97-8f35-65977a71ae74.png)|![image](https://user-images.githubusercontent.com/119515853/215860762-fdce44dc-0fbc-40ea-80ed-f8af3ff69bb7.png)|
-| CIRCUIT DIAGRAM |        |       |           |![system circuit](https://user-images.githubusercontent.com/119515853/216121664-ffad59db-a93e-4d50-8c4b-5b88bfc1dae5.png)|
+|CIRCUIT DIAGRAM|![subsystem circuit 1](https://user-images.githubusercontent.com/119515853/216136046-2d22e5ba-0fad-44d8-a383-3761d5eb70b2.png)|![subsystem 2 circuit diagram](https://user-images.githubusercontent.com/119515853/216144827-5d0099ca-0f21-42af-878a-3f29fdb88eb9.png)|![SUBSYSTEM 3](https://user-images.githubusercontent.com/119515853/216154138-32c7a22b-1ee5-4a95-9516-05a3860bb4b8.png)|![system circuit](https://user-images.githubusercontent.com/119515853/216134092-3e0a3877-6f28-4456-91f7-b59de7ab054c.png)|
+
        
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 |BILL OF MATERIALS|
