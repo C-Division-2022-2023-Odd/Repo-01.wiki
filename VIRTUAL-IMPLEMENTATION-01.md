@@ -17,8 +17,8 @@
 |6     |A4988 Driver module|                                          |                      |                 |                             |
 |7     |MDF Board|                                          |                      |                 |                             |
 |8     |Plexiglass|                                          |                      |                 |                             |
-|9     |         |                                          |                      |                 |                             |
-|10    |         |                                          |                      |                 |                             |
+|9     |Conveyor belt|                                          |                      |                 |                             |
+|10    |Robotic arm |                                          |                      |                 |                             |
 |11    |         |                                          |                      |                 |                             |
                 
 
