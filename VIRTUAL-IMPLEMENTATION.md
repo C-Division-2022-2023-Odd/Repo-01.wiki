@@ -11,16 +11,15 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IS NEEDED|
 |-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
-|1    |Arduino nano|                                          |                      |                 |                             |
+|1  |index table|                                           |                      |                |                              |                                                                                                             
 |2     |Nema 17 stepper|                                          |                      |                 |                             |
 |3     |TCS2300 colour sensor|                                          |                      |                 |                             |
-|4     |micro servo|                                          |                      |                 |                             |
-|5     |20*20Alu.profile|                                          |                      |                 |                             |
-|6     |A4988 Driver module|                                          |                      |                 |                             |
-|7     |MDF Board|                                          |                      |                 |                             |
-|8     |Plexiglass|                                          |                      |                 |                             |
-|9     |Conveyor belt|                                          |                      |                 |                             |
-|10    |Robotic arm |                                          |                      |                 |                             |
+|4     |micro servo|                                          |                      |                 |                             ||                                                                |                                             
+|5    |A4988 Driver module|                                          |                      |                 |                             |
+|6     |MDF Board|                                          |                      |                 |                             |
+|7     |Plexiglass|                                          |                      |                 |                             |
+|8     |Conveyor belt|                                          |                      |                 |                             |
+|9   |Robotic arm |                                          |                      |                 |                             |
 
                 
 
