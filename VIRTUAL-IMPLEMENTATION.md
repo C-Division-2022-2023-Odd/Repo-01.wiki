@@ -1,6 +1,6 @@
 |       | SUBSYSTEM 1|   SUBSYSTEM 2| SUBSYSTEM 3| SYSTEM|
 |---------|----------|--------------|-------------|-------|
-| 3D MODEL |          |            |             |         |
+| 3D MODEL |![subsystem 1 model](https://user-images.githubusercontent.com/119515853/216403156-e52771fa-a686-4e58-aa98-8ca10ea89160.jpg) |![subsystem 2 model](https://user-images.githubusercontent.com/119515853/216401451-4c957518-5da5-4562-bbdf-c0a2c2a6c011.jpg) |          |           |    dt     |
 | FLOW CHART |![image](https://user-images.githubusercontent.com/119601984/216087643-1aacefb5-8c03-4c90-b994-40c946ae1385.png)|![image](https://user-images.githubusercontent.com/119601984/216086830-1e72ed55-b4be-4dfe-9509-28802d16a777.png)|![image](https://user-images.githubusercontent.com/119601984/216102513-fa510e23-a521-4c97-8f35-65977a71ae74.png)|![image](https://user-images.githubusercontent.com/119515853/215860762-fdce44dc-0fbc-40ea-80ed-f8af3ff69bb7.png)|
 |CIRCUIT DIAGRAM|![subsystem circuit 1](https://user-images.githubusercontent.com/119515853/216136046-2d22e5ba-0fad-44d8-a383-3761d5eb70b2.png)|![subsystem 2 circuit diagram](https://user-images.githubusercontent.com/119515853/216144827-5d0099ca-0f21-42af-878a-3f29fdb88eb9.png)|![SUBSYSTEM 3](https://user-images.githubusercontent.com/119515853/216154138-32c7a22b-1ee5-4a95-9516-05a3860bb4b8.png)|![system circuit](https://user-images.githubusercontent.com/119515853/216134092-3e0a3877-6f28-4456-91f7-b59de7ab054c.png)|
 
@@ -11,15 +11,17 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IS NEEDED|
 |-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
-|1  |index table|                              wood             |       rotating               |     1           |          yes                    |                                                                                                             
-|2     |Nema 17 stepper|                                          |                      |    1             |                             |
-|3     |TCS2300 colour sensor|                                          |                      |    1             |                             |
-|4     |micro servo|                                          |                      |      1           |                             ||                                                                |                                             
-|5    |A4988 Driver module|                                          |                      | 1                |                             |
-|6     |MDF Board|                                          |                      |    1             |                             |
-|7     |Plexiglass|                                          |                      |   1              |                             |
-|8     |Conveyor belt|                                          |                      |  1               |                             |
-|9   |Robotic arm |       acrylic sheet                                   |                      |   1              |                             |
+|1  |index table|                              Wood             |       3mm , radiuds 50mm          |     1           |       Cutting                   |                                                                                                             
+|2     |Nema 17 stepper|       -                                   |                      |    1             |                             |
+|3     |TCS2300 colour sensor|  -                                        |  20*5 cm                    |    1             |                             |
+|4     |micro servo|      -                                    |                      |      1           |                             ||                                                                |                                             
+|5    |A4988 Driver module|             -            |                      | 1                |                             |
+|6     |MDF Board|    Wood                                      |  8mm                    |    2            |                             |
+|7     |Plexiglass|                                          |  3mm                    |   1              |           Laser cutting            |
+|8     |Conveyor belt|  Rubber sheet                                        |                      |  1               |                             |
+|9   |Robotic arm |       Acrylic sheet                                   |                      |   1              |                             |
+|10|ALU profile|     |  20*20 mm | 2  | Cutting |
+|11| Arduino nano |      |       |      |
 
                 
 
