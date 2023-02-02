@@ -11,7 +11,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IS NEEDED|
 |-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
-|1  |index table|                                           |                      |                |                              |                                                                                                             
+|1  |index table|                              wood             |       rotating               |     1           |          yes                    |                                                                                                             
 |2     |Nema 17 stepper|                                          |                      |                 |                             |
 |3     |TCS2300 colour sensor|                                          |                      |                 |                             |
 |4     |micro servo|                                          |                      |                 |                             ||                                                                |                                             
