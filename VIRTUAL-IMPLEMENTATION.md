@@ -19,7 +19,7 @@
 |6     |MDF Board|                                          |                      |                 |                             |
 |7     |Plexiglass|                                          |                      |                 |                             |
 |8     |Conveyor belt|                                          |                      |                 |                             |
-|9   |Robotic arm |                                          |                      |                 |                             |
+|9   |Robotic arm |       acrylic sheet                                   |                      |                 |                             |
 
                 
 
