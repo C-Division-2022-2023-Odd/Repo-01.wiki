@@ -12,9 +12,9 @@
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IS NEEDED|
 |-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
 |1  |index table|                              Wood             |       3mm , radiuds 50mm          |     1           |       Cutting                   |                                                                                                             
-|2     |Nema 17 stepper|       -                                   |                      |    1             |                             |
+|2     |Nema 17 stepper|       -                                   |          -            |    1             |                             |
 |3     |TCS2300 colour sensor|  -                                        |  20*5 cm                    |    1             |                             |
-|4     |micro servo|      -                                    |                      |      1           |                             ||                                                                |                                             
+|4     |micro servo|      -                                    |     -                 |      1           |                             ||                                                                |                                             
 |5    |A4988 Driver module|             -            |                      | 1                |                             |
 |6     |MDF Board|    Wood                                      |  8mm                    |    2            |                             |
 |7     |Plexiglass|                                          |  3mm                    |   1              |           Laser cutting            |
