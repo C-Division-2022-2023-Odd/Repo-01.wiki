@@ -11,7 +11,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IS NEEDED|
 |-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
-|1  |index table|                              Wood             |       3mm , radiuds 50mm          |     1           |       Cutting                   |                                                                                                             
+|1  |Index table|                              Wood             |       3mm , radiuds 50mm          |     1           |       Cutting                   |                                                                                                             
 |2     |Nema 17 stepper|       -                                   |          -            |    1             |                             |
 |3     |TCS2300 colour sensor|  -                                        |  20*5 cm                    |    1             |                             |
 |4     |micro servo|      -                                    |     -                 |      1           |                             ||                                                                |                                             
