@@ -1,1 +1,0 @@
-![calculation]("C:\Users\nived\OneDrive\Pictures\Screenshot (4).png")
