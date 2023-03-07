@@ -1,4 +1,4 @@
-|       | SUBSYSTEM 1|   SUBSYSTEM 2| SUBSYSTEM 3| SYSTEM|
+|        | SUBSYSTEM 1|   SUBSYSTEM 2| SUBSYSTEM 3| SYSTEM|
 |---------|----------|--------------|-------------|-------|
 | 3D MODEL |![subsystem 1 model](https://user-images.githubusercontent.com/119515853/216403156-e52771fa-a686-4e58-aa98-8ca10ea89160.jpg) |![subsystem 2 model](https://user-images.githubusercontent.com/119515853/216401451-4c957518-5da5-4562-bbdf-c0a2c2a6c011.jpg) |![subsystem 3 model](https://user-images.githubusercontent.com/119515853/217054871-b6ed95bd-05b1-4ff1-9c4a-486ec2f02b8a.jpg)         |           |    dt     |
 | FLOW CHART |![image](https://user-images.githubusercontent.com/119601984/216087643-1aacefb5-8c03-4c90-b994-40c946ae1385.png)|![image](https://user-images.githubusercontent.com/119601984/216086830-1e72ed55-b4be-4dfe-9509-28802d16a777.png)|![image](https://user-images.githubusercontent.com/119601984/216102513-fa510e23-a521-4c97-8f35-65977a71ae74.png)|![image](https://user-images.githubusercontent.com/119515853/215860762-fdce44dc-0fbc-40ea-80ed-f8af3ff69bb7.png)|
