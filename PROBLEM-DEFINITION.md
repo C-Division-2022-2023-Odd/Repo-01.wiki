@@ -28,7 +28,26 @@ BASIC SURVEY AND REQUIREMENTS
 3.Problem definition 
 
 Need statement: There is a need to sort materials based on colour.
+ 
+CLIENT'S OBJECTIVES:
 
+|Sl.no | Objectives |
+|-------|-----------|
+|1 |The machine should be semi automatic |
+| 2| The machine should be portable |
+| 3 |Machine should be made up of acrylic sheet or foam board |
+|4 | Machine should be user friendly |
+
+
+
+PROBLEM DEFINITION : 
+The machine should be semi automatic, portable. It should be made up of acrylic sheet or foam board. The machine should be user friendly.
+
+**IDENTIFYING CONSTRAINTS** 
+
+|Sl.no | Constraints |
+|------|-------------|
+| 1 | The budget of the machine is 5000|
 
 
 
