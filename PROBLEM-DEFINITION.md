@@ -66,7 +66,8 @@ The machine should be built within a budget of 5000 and the dimension should be 
 |3| Machine should have Bluetooth connectivity|
 | 4| Machine should be interactive with user |
 
-
+Problem definition : 
+The machine should be able to detect load ,should be user friendly . It should have sensor and Bluetooth connectivity. It should be hydraulic operated and should have capacity to lift object.
 
 
 
