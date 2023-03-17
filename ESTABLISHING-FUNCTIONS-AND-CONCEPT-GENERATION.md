@@ -1,10 +1,11 @@
 | Sl. no | Functions |
 |--------|-----------|
-| 1 | Transfer the coin to sensing area |
-| 2 |Sense the coin | 
-| 3 |Identify the coin | 
-|4|Drop the coin  |
-| 5 | Indicating the end of process | 
+| 1 | Transfer the coin to rotating unit |
+| 2 |Rotation of index table | 
+| 3 |Separation of coin |
+| 4 |Sorting based on colour |
+|5 | Movement based on Bluetooth|
+
 
 
 FUNCTION TREE
