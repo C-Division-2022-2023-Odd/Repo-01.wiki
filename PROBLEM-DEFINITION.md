@@ -64,10 +64,11 @@ The machine should be built within a budget of 5000 and the dimension should be 
 | 1 | The machine should rotate and segregate materials||
 | 2 | The machine should be able to detect load |
 |3| Machine should have Bluetooth connectivity|
-| 4| Machine should be interactive with user |
+| 4| Machine should be user friendly |
+
 
 Problem definition : 
-The machine should be able to detect load ,should be user friendly . It should have sensor and Bluetooth connectivity. It should be hydraulic operated and should have capacity to lift object.
+The machine should segregate materials and should be user friendly . It should have sensor and Bluetooth connectivity. 
 
 
 
