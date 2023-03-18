@@ -1,0 +1,1 @@
+The machine is very safe for user
