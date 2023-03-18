@@ -38,5 +38,5 @@ BATTERY SIZING:
 |Sl.no. | Components | Quantity | Voltage required | Current drawn|
 |-- | -- | -- | -- | --|
 |1 | Stepper motor | 01 | 12v | 1200 mA|
-|2 | Aurdino Mega | 01 | 5v | 40 mA|
+|2 | Arduino Mega | 01 | 5v | 40 mA|
 
