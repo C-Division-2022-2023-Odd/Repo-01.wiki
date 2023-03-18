@@ -4,7 +4,7 @@
 
   
 
-Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
+Task 2 : Write Pugh chart for the 4 alternative designs shown in figures  
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
 |-------------------|--------|-----------|---------|----------|----------|
 |Safety |8 | + | datum | 0| -
@@ -19,5 +19,5 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
 |DESIGN NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |---------|---------|---------------|---------------------------|
-|1|safety|-      | 8   | The safety of user is very important|
-|
+|1|safety|-      | +  | dtfvh|
+|2 | - | datum | | The machine is very safe for user |
