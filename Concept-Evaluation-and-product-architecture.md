@@ -14,10 +14,4 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 |Cost | 6 | +| datum | + | datum|
 |Score(+) |  | 24 | 0 | 16 | 0|
 |Score (-) |   | -13 | 0 | -11 | 0|
-|Total |   | 11 |  |5 | 0|
-
-5.1 JUSTIFICATIONS FOR SCORE GIVEN 
-|DESIGN NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
-|---------|---------|---------------|---------------------------|
-|1|safety|-      | +  | dtfvh|
-|2 | - | datum | | The machine is very safe for user |
+|Total |   | 11 |  |5 |  |   |
